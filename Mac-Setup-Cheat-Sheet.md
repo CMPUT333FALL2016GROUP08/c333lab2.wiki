@@ -1,5 +1,6 @@
 Start sshXX in Terminal
-	> ./sshXX 08 yourccid
+	
+> ./sshXX 08 yourccid
 	
 VNCviewer For Windows VM
 
