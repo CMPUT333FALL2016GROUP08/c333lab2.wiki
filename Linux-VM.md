@@ -36,7 +36,7 @@ Open a new terminal:
 	tftp> get mytftpcontent.pdf
 
 
-#Account
+#User
 
 root
 
