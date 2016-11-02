@@ -3,14 +3,19 @@
 Before you start building new set of rules, you might want to clean-up all the default rules, and existing rules. Use the iptables flush command as shown below to do this.
 
 `iptables -F`
+
 (or)
+
 `iptables --flush`
+
 # 2. Set Default Chain Policies
 
 The default chain policy is ACCEPT. Change this to DROP for all INPUT, FORWARD, and OUTPUT chains as shown below.
 
 `iptables -P INPUT DROP`
+
 `iptables -P FORWARD DROP`
+
 `iptables -P OUTPUT DROP`
 When you make both INPUT, and OUTPUT chain’s default policy as DROP, for every firewall rule requirement you have, you should define two rules. i.e one for incoming and one for outgoing.
 
