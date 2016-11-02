@@ -9,8 +9,7 @@ You are given an encrypted file (ciphertext1). You know that the plaintext that 
 
 student1: changeme -> michaelyeg
 
-student2: changeme -> tkCANbaCOMBO0apasc11ctwtet
-The key can be a combination of any printable ASCII characters. The way the encryption takes
+student2: changeme -> shuming2
 
 # Linux VM
 root: changeme
