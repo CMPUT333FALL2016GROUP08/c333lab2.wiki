@@ -27,9 +27,9 @@ File: "mytftpcontent.pdf"
 
 Start the server:
 
-	/opt/opentftp/opentftpd -v
+	/opt/opentftp/opentftpd -v &
 
-Open a new terminal:
+Client:
 
 	tftp localhost
 
