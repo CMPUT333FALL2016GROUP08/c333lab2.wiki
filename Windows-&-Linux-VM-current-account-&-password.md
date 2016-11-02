@@ -4,10 +4,12 @@ From the first two lines of the first assignment, part 1
 
 # Linux VM
 root: changeme -> yagaefCTEXT1)
+
 You are given an encrypted file (ciphertext1).
 
 # Windows VM
 admin: changeme -> watF1LEatiweu
+
 Converted from sentence "was a text file and that it was encrypted using"
 
 student1: michaelyeg
