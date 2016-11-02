@@ -1,6 +1,7 @@
 # Windows VM
 Based on the Schneier scheme :https://www.schneier.com/blog/archives/2014/03/choosing_secure_1.html#!s!xkcd
 From the first three lines of the first assignment, part 1
+
 WinVNC: changeme
 
 admin: changeme -> yagaefCTEXT1)ykn0wttptwencrypted
