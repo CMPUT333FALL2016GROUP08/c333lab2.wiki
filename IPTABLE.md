@@ -12,3 +12,7 @@ https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#IPv4_CIDR_blocks
 
 #TCP vs. UDP
 http://www.diffen.com/difference/TCP_vs_UDP
+
+tcp: http, ftp
+
+udp: tftp
