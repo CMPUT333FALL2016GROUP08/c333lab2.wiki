@@ -14,7 +14,7 @@ http://serverfault.com/questions/157375/reject-vs-drop-when-using-iptables
 
 As a general rule, use REJECT when you want the other end to know the port is unreachable' use DROP for connections to hosts you don't want people to see.
 
-#CIDR BLOCKS
+#CIDR BLOCKS (ip address)
 https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#IPv4_CIDR_blocks
 
 #TCP vs. UDP
