@@ -1,15 +1,17 @@
-# Windows VM
+
 Based on the Schneier scheme :https://www.schneier.com/blog/archives/2014/03/choosing_secure_1.html#!s!xkcd
-From the first three lines of the first assignment, part 1
-
-WinVNC: changeme
-
-admin: changeme -> yagaefCTEXT1)ykn0wttptwencrypted
-You are given an encrypted file (ciphertext1). You know that the plaintext that was encrypted
-
-student1: changeme -> michaelyeg
-
-student2: changeme -> shuming2
+From the first two lines of the first assignment, part 1
 
 # Linux VM
-root: changeme
+root: changeme -> yagaefCTEXT1)
+You are given an encrypted file (ciphertext1).
+
+# Windows VM
+admin: changeme -> watF1LEatiweu
+was a text file and that it was encrypted using
+
+student1: changeme
+
+student2: changeme
+
+WinVNC: changeme
