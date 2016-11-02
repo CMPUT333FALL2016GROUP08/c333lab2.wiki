@@ -3,6 +3,8 @@
     iptables-save > /etc/iptables
     iptables-restore < /etc/iptables
 
+log message: /var/log/messages
+
 #REJECT vs. DROP
 http://www.chiark.greenend.org.uk/~peterb/network/drop-vs-reject
 
