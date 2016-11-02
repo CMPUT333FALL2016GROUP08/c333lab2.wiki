@@ -9,3 +9,6 @@ As a general rule, use REJECT when you want the other end to know the port is un
 
 #CIDR BLOCKS
 https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#IPv4_CIDR_blocks
+
+#TCP vs. UDP
+http://www.diffen.com/difference/TCP_vs_UDP
