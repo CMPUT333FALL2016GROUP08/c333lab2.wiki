@@ -1,3 +1,8 @@
+/etc/iptable
+
+    iptables-save > /etc/iptables
+    iptables-restore < /etc/iptables
+
 #REJECT vs. DROP
 http://www.chiark.greenend.org.uk/~peterb/network/drop-vs-reject
 
