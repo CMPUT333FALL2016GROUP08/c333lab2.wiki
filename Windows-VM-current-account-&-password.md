@@ -10,8 +10,8 @@ You are given an encrypted file (ciphertext1).
 admin: changeme -> watF1LEatiweu
 was a text file and that it was encrypted using
 
-student1: changeme
+student1: michaelyeg
 
-student2: changeme
+student2: shuming2
 
 WinVNC: changeme
