@@ -14,9 +14,9 @@ The default chain policy is ACCEPT. Change this to DROP for all INPUT, FORWARD, 
 
 `iptables -P INPUT DROP`
 
-`iptables -P FORWARD DROP`
-
+`iptables -P FORWARD DROP`\n
 `iptables -P OUTPUT DROP`
+
 When you make both INPUT, and OUTPUT chain’s default policy as DROP, for every firewall rule requirement you have, you should define two rules. i.e one for incoming and one for outgoing.
 
 In all our examples below, we have two rules for each scenario, as we’ve set DROP as default policy for both INPUT and OUTPUT chain.
