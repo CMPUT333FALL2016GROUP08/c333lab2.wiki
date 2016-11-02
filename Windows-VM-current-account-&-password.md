@@ -7,8 +7,7 @@ WinVNC: changeme
 admin: changeme -> yagaefCTEXT1)ykn0wttptwencrypted
 You are given an encrypted file (ciphertext1). You know that the plaintext that was encrypted
 
-student1: changeme -> watF1LEatiweuAvariationotvc
-was a text file and that it was encrypted using a variation of the Vigen cipher.
+student1: changeme -> michaelyeg
 
 student2: changeme -> tkCANbaCOMBO0apasc11ctwtet
 The key can be a combination of any printable ASCII characters. The way the encryption takes
