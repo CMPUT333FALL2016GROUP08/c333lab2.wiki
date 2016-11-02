@@ -1,7 +1,7 @@
 #REJECT vs. DROP
 http://www.chiark.greenend.org.uk/~peterb/network/drop-vs-reject
 
-An experiment on Linux gives 0.01seconds for a REJECT to give an application error from a TCP connection, but 189 seconds for DROP
+An experiment on Linux gives 0.01s for a REJECT to give an application error from a TCP connection, but 189s for DROP
 
 http://serverfault.com/questions/157375/reject-vs-drop-when-using-iptables
 
