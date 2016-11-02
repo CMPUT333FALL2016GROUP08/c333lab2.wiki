@@ -8,7 +8,7 @@ You are given an encrypted file (ciphertext1).
 
 # Windows VM
 admin: changeme -> watF1LEatiweu
-was a text file and that it was encrypted using
+Converted from sentence "was a text file and that it was encrypted using"
 
 student1: michaelyeg
 
