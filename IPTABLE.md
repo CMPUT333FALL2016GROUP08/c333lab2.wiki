@@ -6,3 +6,6 @@ An experiment on Linux gives 0.01s for a REJECT to give an application error fro
 http://serverfault.com/questions/157375/reject-vs-drop-when-using-iptables
 
 As a general rule, use REJECT when you want the other end to know the port is unreachable' use DROP for connections to hosts you don't want people to see.
+
+#CIDR BLOCKS
+https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#IPv4_CIDR_blocks
