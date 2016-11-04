@@ -1,5 +1,6 @@
 
-Based on the Schneier scheme :https://www.schneier.com/blog/archives/2014/03/choosing_secure_1.html#!s!xkcd
+Based on the Schneier scheme: https://www.schneier.com/blog/archives/2014/03/choosing_secure_1.html#!s!xkcd
+
 From the first two lines of the first assignment, part 1
 
 # Linux VM
