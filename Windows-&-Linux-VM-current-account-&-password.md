@@ -7,6 +7,10 @@ root: changeme -> yagaefCTEXT1)
 
 You are given an encrypted file (ciphertext1).
 
+student1: michaelyeg
+
+student2: shuming2
+
 # Windows VM
 admin: changeme -> watF1LEatiweu
 
