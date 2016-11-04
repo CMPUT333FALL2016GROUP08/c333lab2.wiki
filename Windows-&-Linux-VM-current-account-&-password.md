@@ -7,9 +7,9 @@ root: changeme -> yagaefCTEXT1)
 
 You are given an encrypted file (ciphertext1).
 
-student1: michaelyeg
+student1: michaelyegFw
 
-student2: shuming2
+student2: shuming2Fw
 
 # Windows VM
 admin: changeme -> watF1LEatiweu
